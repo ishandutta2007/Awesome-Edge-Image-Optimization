@@ -1,6 +1,6 @@
 # Awesome-Edge-Image-Optimization
 
-# Top Edge Image Optimization Ecosystem
+## Top Edge Image Optimization Ecosystem
 
 **Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
 *Focused on On-the-Fly Image Resizing, Next-Gen Format Transcoding (AVIF, WebP, JPEG XL), Smart Cropping, Edge Media Proxies & High-Speed Codec Libraries*  
