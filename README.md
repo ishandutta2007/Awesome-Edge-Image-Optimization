@@ -22,35 +22,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-- **[Cloudflare Images & Image Resizing](https://cloudflare.com)**  
-  Global Anycast edge image optimization service transforming, resizing, cropping, and auto-converting images to WebP and AVIF via URL parameters or Cloudflare Workers across 300+ cities.
-
-- **[Cloudinary](https://cloudinary.com)**  
-  Comprehensive programmable media platform offering URL-based image transformations, AI-powered smart cropping/background removal, automatic format (`f_auto`) and quality (`q_auto`) selection, and global CDN delivery.
-
-- **[Imgix](https://imgix.com)**  
-  Real-time image processing and global CDN service optimizing, resizing, and enhancing master images on the fly via expressive query-string APIs.
-
-- **[Uploadcare](https://uploadcare.com)**  
-  End-to-end file uploading, media processing, and adaptive delivery CDN featuring automatic WebP/AVIF negotiation, face detection cropping, and responsive image widgets.
-
-- **[ImageKit.io](https://imagekit.io)**  
-  Real-time image and video optimization CDN integrating directly with existing S3, GCS, Azure, or HTTP origins to deliver URL-driven resizing, compression, and smart cropping.
-
-- **[Sirv](https://sirv.com)**  
-  High-speed image CDN and digital asset management platform providing automatic format conversion, lazy-loading responsive images, 360-degree product spins, and deep zoom.
-
-- **[Fastly Image Optimizer (Fastly IO)](https://fastly.com)**  
-  Edge-native image transformation engine running directly on Fastly's global PoPs to resize, crop, recompress, and transcode images with instant surrogate-key purging.
-
-- **[Akamai Image & Video Manager](https://akamai.com)**  
-  Automated edge media optimization solution analyzing device viewport, network speed, and perceptual quality to deliver tailored derivative images globally.
-
-- **[TwicPics](https://twicpics.com)**  
-  Context-aware, real-time responsive image SaaS that automatically detects exact CSS container dimensions and device DPR to serve pixel-perfect media assets.
-
-- **[Gumlet](https://gumlet.com)**  
-  Automated image and video optimization CDN offering zero-code responsive resizing, AVIF/WebP delivery, perceptual quality tuning, and multi-CDN routing.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Akamai Image & Video Manager](https://akamai.com)** | Automated edge media optimization solution analyzing device viewport, network speed, and perceptual quality to deliver tailored derivative images globally. | Enterprise contracts (bundled with Akamai Ion; custom quote based on GB delivered & transformations) | Free trial available (dynamically provisioned limits via sales/trial onboarding; requires Akamai Ion) | ~$4.21B FY2025 revenue (~$15B–$17B market cap) |
+| **[Cloudflare Images & Image Resizing](https://cloudflare.com)** | Global Anycast edge image optimization service transforming, resizing, cropping, and auto-converting images to WebP and AVIF via URL parameters or Cloudflare Workers across 300+ cities. | $5/month for 100,000 stored images + $1/100,000 delivered; Image Transformations: $0.50 per 1,000 unique transformations after free tier | Free Forever: 5,000 unique transformations/month (returns 9422 error when exceeded) | ~$2.17B FY2025 revenue (~$105B–$115B market cap) |
+| **[Fastly Image Optimizer (Fastly IO)](https://fastly.com)** | Edge-native image transformation engine running directly on Fastly's global PoPs to resize, crop, recompress, and transcode images with instant surrogate-key purging. | $0.50 per 10,000 requests (100K–10M tier); scales down to $0.01 per 10,000 requests at >5B | Free Forever: 100,000 image requests/month | ~$624M FY2025 revenue (NYSE: FSLY) |
+| **[Cloudinary](https://cloudinary.com)** | Comprehensive programmable media platform offering URL-based image transformations, AI-powered smart cropping/background removal, automatic format (`f_auto`) and quality (`q_auto`) selection, and global CDN delivery. | Plus plan starts at $99/month ($89/month billed annually) | Free Forever: 25 credits/month (1 credit = 1,000 transformations, 1 GB storage, or 1 GB bandwidth) | $100M+ ARR (~$2B valuation) |
+| **[Imgix](https://imgix.com)** | Real-time image processing and global CDN service optimizing, resizing, and enhancing master images on the fly via expressive query-string APIs. | Starter bundle starts at $25/month (consumption/credit-based) | Free Trial Only: 30-day trial with 100 free credits (no credit card required) | ~$10M–$15M est. ARR ($11.5M total funding) |
+| **[Uploadcare](https://uploadcare.com)** | End-to-end file uploading, media processing, and adaptive delivery CDN featuring automatic WebP/AVIF negotiation, face detection cropping, and responsive image widgets. | Pay-as-you-grow / Pro plans start at $20–$66/month | Free Forever: 1,000 operations/month, 1 GB storage, 5 GB bandwidth/month, 500 MB max file size | ~$4M est. ARR (acquired by Tiugo Technologies) |
+| **[ImageKit.io](https://imagekit.io)** | Real-time image and video optimization CDN integrating directly with existing S3, GCS, Azure, or HTTP origins to deliver URL-driven resizing, compression, and smart cropping. | Lite plan starts at $9/month + pay-as-you-go overages (Pro starts at $89/month) | Free Forever: 20 GB bandwidth/month, 3 GB storage, 500 video processing units | ~$3.5M–$4M est. revenue (bootstrapped) |
+| **[Sirv](https://sirv.com)** | High-speed image CDN and digital asset management platform providing automatic format conversion, lazy-loading responsive images, 360-degree product spins, and deep zoom. | Business plan starts at $19/month (flat rate, ~5 GB storage) | Free Forever: 5,000 new image processing requests/month, 3 users, no custom domains, watermarked spins/zooms | ~$1.4M est. annual revenue (bootstrapped) |
+| **[Gumlet](https://gumlet.com)** | Automated image and video optimization CDN offering zero-code responsive resizing, AVIF/WebP delivery, perceptual quality tuning, and multi-CDN routing. | Creator/Starter plans start at $15–$25/month | Free Forever: ~2 GB storage, 100–250 GB streaming bandwidth/month, 1 workspace seat | ~$400K–$500K+ est. ARR ($1.6M seed funding) |
+| **[TwicPics](https://twicpics.com)** | Context-aware, real-time responsive image SaaS that automatically detects exact CSS container dimensions and device DPR to serve pixel-perfect media assets. | Entry/Basic plans start at $19/month (usage-based) | Free Forever: 3 GB optimized CDN bandwidth/month | ~$455K est. ARR ($1.4M–$1.9M total funding) |
 
 ## Open-Source GitHub Projects
 
