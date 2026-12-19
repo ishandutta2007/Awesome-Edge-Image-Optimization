@@ -67,66 +67,66 @@ The global **Image Optimization & Edge Media Delivery** market is estimated at *
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending):*
+*Sorted by GitHub_Stars (descending):*
 
-- **[Caddy](https://github.com/caddyserver/caddy)** [![GitHub stars](https://img.shields.io/github/stars/caddyserver/caddy?style=social&color=white)](https://github.com/caddyserver/caddy/stargazers)  
+- **[Caddy](https://github.com/caddyserver/caddy)** [![GitHub_Stars](https://img.shields.io/github/stars/caddyserver/caddy?style=social&color=white)](https://github.com/caddyserver/caddy/stargazers)  
   Modern open-source edge reverse proxy and HTTP/3 web server frequently paired with `imgproxy` or `IPX` and distributed caching middleware (e.g., Souin) for zero-ops edge media delivery.
 
-- **[NGINX](https://github.com/nginx/nginx)** [![GitHub stars](https://img.shields.io/github/stars/nginx/nginx?style=social&color=white)](https://github.com/nginx/nginx/stargazers)  
+- **[NGINX](https://github.com/nginx/nginx)** [![GitHub_Stars](https://img.shields.io/github/stars/nginx/nginx?style=social&color=white)](https://github.com/nginx/nginx/stargazers)  
   Ubiquitous open-source edge web server and caching reverse proxy widely used to cache transformed image derivatives (`proxy_cache`) and perform lightweight on-the-fly resizing (`ngx_http_image_filter_module`).
 
-- **[Sharp (`lovell/sharp`)](https://github.com/lovell/sharp)** [![GitHub stars](https://img.shields.io/github/stars/lovell/sharp?style=social&color=white)](https://github.com/lovell/sharp/stargazers)  
+- **[Sharp (`lovell/sharp`)](https://github.com/lovell/sharp)** [![GitHub_Stars](https://img.shields.io/github/stars/lovell/sharp?style=social&color=white)](https://github.com/lovell/sharp/stargazers)  
   Industry-standard Node.js high-speed image processing library built on `libvips` capable of resizing and converting JPEG, PNG, WebP, AVIF, and TIFF images 4x–5x faster than ImageMagick.
 
-- **[Squoosh](https://github.com/GoogleChromeLabs/squoosh)** [![GitHub stars](https://img.shields.io/github/stars/GoogleChromeLabs/squoosh?style=social&color=white)](https://github.com/GoogleChromeLabs/squoosh/stargazers)  
+- **[Squoosh](https://github.com/GoogleChromeLabs/squoosh)** [![GitHub_Stars](https://img.shields.io/github/stars/GoogleChromeLabs/squoosh?style=social&color=white)](https://github.com/GoogleChromeLabs/squoosh/stargazers)  
   Open-source image compression web app and codec comparison toolkit by Google Chrome Labs supporting WebP, AVIF, MozJPEG, OxiPNG, and JPEG XL in-browser via WebAssembly.
 
-- **[libvips](https://github.com/libvips/libvips)** [![GitHub stars](https://img.shields.io/github/stars/libvips/libvips?style=social&color=white)](https://github.com/libvips/libvips/stargazers)  
+- **[libvips](https://github.com/libvips/libvips)** [![GitHub_Stars](https://img.shields.io/github/stars/libvips/libvips?style=social&color=white)](https://github.com/libvips/libvips/stargazers)  
   Demand-driven, horizontally threaded open-source C/C++ image processing library engineered for blazing-fast speed and minimal memory footprint—powering `imgproxy`, `Sharp`, and `imaginary`.
 
-- **[imgproxy](https://github.com/imgproxy/imgproxy)** [![GitHub stars](https://img.shields.io/github/stars/imgproxy/imgproxy?style=social&color=white)](https://github.com/imgproxy/imgproxy/stargazers)  
+- **[imgproxy](https://github.com/imgproxy/imgproxy)** [![GitHub_Stars](https://img.shields.io/github/stars/imgproxy/imgproxy?style=social&color=white)](https://github.com/imgproxy/imgproxy/stargazers)  
   Flagship, ultra-fast, security-hardened open-source image processing server written in Go and powered by `libvips` for resizing, smart cropping, watermarking, and AVIF/WebP/JXL conversion on the fly.
 
-- **[Thumbor](https://github.com/thumbor/thumbor)** [![GitHub stars](https://img.shields.io/github/stars/thumbor/thumbor?style=social&color=white)](https://github.com/thumbor/thumbor/stargazers)  
+- **[Thumbor](https://github.com/thumbor/thumbor)** [![GitHub_Stars](https://img.shields.io/github/stars/thumbor/thumbor?style=social&color=white)](https://github.com/thumbor/thumbor/stargazers)  
   Smart, extensible open-source imaging service written in Python featuring OpenCV face/feature-aware smart cropping, dynamic filters, WebP/AVIF negotiation, and pluggable storage/cache backends.
 
-- **[imaginary (`h2non/imaginary`)](https://github.com/h2non/imaginary)** [![GitHub stars](https://img.shields.io/github/stars/h2non/imaginary?style=social&color=white)](https://github.com/h2non/imaginary/stargazers)  
+- **[imaginary (`h2non/imaginary`)](https://github.com/h2non/imaginary)** [![GitHub_Stars](https://img.shields.io/github/stars/h2non/imaginary?style=social&color=white)](https://github.com/h2non/imaginary/stargazers)  
   Fast, lightweight, single-binary HTTP microservice written in Go and backed by `libvips` for high-throughput on-the-fly image resizing, cropping, rotation, and format conversion.
 
-- **[pngquant](https://github.com/kornelski/pngquant)** [![GitHub stars](https://img.shields.io/github/stars/kornelski/pngquant?style=social&color=white)](https://github.com/kornelski/pngquant/stargazers)  
+- **[pngquant](https://github.com/kornelski/pngquant)** [![GitHub_Stars](https://img.shields.io/github/stars/kornelski/pngquant?style=social&color=white)](https://github.com/kornelski/pngquant/stargazers)  
   Lossy PNG compressor that reduces PNG file sizes by up to 70% while preserving full alpha transparency and compatibility across all browsers.
 
-- **[MozJPEG (Mozilla)](https://github.com/mozilla/mozjpeg)** [![GitHub stars](https://img.shields.io/github/stars/mozilla/mozjpeg?style=social&color=white)](https://github.com/mozilla/mozjpeg/stargazers)  
+- **[MozJPEG (Mozilla)](https://github.com/mozilla/mozjpeg)** [![GitHub_Stars](https://img.shields.io/github/stars/mozilla/mozjpeg?style=social&color=white)](https://github.com/mozilla/mozjpeg/stargazers)  
   Improved open-source JPEG encoder engineered by Mozilla to reduce JPEG file sizes by 10%–15% while maintaining full backward compatibility with all legacy browsers.
 
-- **[Imageflow (`imazen/imageflow`)](https://github.com/imazen/imageflow)** [![GitHub stars](https://img.shields.io/github/stars/imazen/imageflow?style=social&color=white)](https://github.com/imazen/imageflow/stargazers)  
+- **[Imageflow (`imazen/imageflow`)](https://github.com/imazen/imageflow)** [![GitHub_Stars](https://img.shields.io/github/stars/imazen/imageflow?style=social&color=white)](https://github.com/imazen/imageflow/stargazers)  
   High-performance, memory-safe open-source image optimization engine and HTTP server written in Rust focusing on superior perceptual compression and security.
 
-- **[OxiPNG](https://github.com/shssoichiro/oxipng)** [![GitHub stars](https://img.shields.io/github/stars/shssoichiro/oxipng?style=social&color=white)](https://github.com/shssoichiro/oxipng/stargazers)  
+- **[OxiPNG](https://github.com/shssoichiro/oxipng)** [![GitHub_Stars](https://img.shields.io/github/stars/shssoichiro/oxipng?style=social&color=white)](https://github.com/shssoichiro/oxipng/stargazers)  
   Multithreaded lossless PNG/APNG optimizer written in Rust, designed as a faster, safer drop-in replacement for OptiPNG.
 
-- **[imageproxy (`willnorris/imageproxy`)](https://github.com/willnorris/imageproxy)** [![GitHub stars](https://img.shields.io/github/stars/willnorris/imageproxy?style=social&color=white)](https://github.com/willnorris/imageproxy/stargazers)  
+- **[imageproxy (`willnorris/imageproxy`)](https://github.com/willnorris/imageproxy)** [![GitHub_Stars](https://img.shields.io/github/stars/willnorris/imageproxy?style=social&color=white)](https://github.com/willnorris/imageproxy/stargazers)  
   Lightweight, caching image proxy written in Go supporting on-the-fly resizing, cropping, rotation, and pluggable cache backends (in-memory, disk, S3, GCS).
 
-- **[libjxl (JPEG XL Reference Implementation)](https://github.com/libjxl/libjxl)** [![GitHub stars](https://img.shields.io/github/stars/libjxl/libjxl?style=social&color=white)](https://github.com/libjxl/libjxl/stargazers)  
+- **[libjxl (JPEG XL Reference Implementation)](https://github.com/libjxl/libjxl)** [![GitHub_Stars](https://img.shields.io/github/stars/libjxl/libjxl?style=social&color=white)](https://github.com/libjxl/libjxl/stargazers)  
   Next-generation open-source image codec supporting lossless JPEG recompression (~20% smaller with zero quality loss), progressive decoding, HDR, and wide color gamut.
 
-- **[weserv/images](https://github.com/weserv/images)** [![GitHub stars](https://img.shields.io/github/stars/weserv/images?style=social&color=white)](https://github.com/weserv/images/stargazers)  
+- **[weserv/images](https://github.com/weserv/images)** [![GitHub_Stars](https://img.shields.io/github/stars/weserv/images?style=social&color=white)](https://github.com/weserv/images/stargazers)  
   Open-source image cache and resize proxy powered by `libvips` and NGINX/LuaJIT, offering high-throughput URL-based transformations and global CDN compatibility.
 
-- **[IPX (UnJS)](https://github.com/unjs/ipx)** [![GitHub stars](https://img.shields.io/github/stars/unjs/ipx?style=social&color=white)](https://github.com/unjs/ipx/stargazers)  
+- **[IPX (UnJS)](https://github.com/unjs/ipx)** [![GitHub_Stars](https://img.shields.io/github/stars/unjs/ipx?style=social&color=white)](https://github.com/unjs/ipx/stargazers)  
   High-performance, self-hosted open-source image optimizer built on `sharp` (`libvips`) designed for modern SSR frameworks (Nuxt, Next.js) and standalone Node.js/Docker edge proxies.
 
-- **[libwebp (Google)](https://github.com/webmproject/libwebp)** [![GitHub stars](https://img.shields.io/github/stars/webmproject/libwebp?style=social&color=white)](https://github.com/webmproject/libwebp/stargazers)  
+- **[libwebp (Google)](https://github.com/webmproject/libwebp)** [![GitHub_Stars](https://img.shields.io/github/stars/webmproject/libwebp?style=social&color=white)](https://github.com/webmproject/libwebp/stargazers)  
   Foundational open-source library and CLI tools (`cwebp`, `dwebp`) for encoding and decoding lossy and lossless WebP images across web and mobile ecosystems.
 
-- **[Picfit](https://github.com/thoas/picfit)** [![GitHub stars](https://img.shields.io/github/stars/thoas/picfit?style=social&color=white)](https://github.com/thoas/picfit/stargazers)  
+- **[Picfit](https://github.com/thoas/picfit)** [![GitHub_Stars](https://img.shields.io/github/stars/thoas/picfit?style=social&color=white)](https://github.com/thoas/picfit/stargazers)  
   Lightweight, open-source image resizing server written in Go supporting S3, GCS, and local storage backends with KV caching (Redis/Memcached) and URL signature protection.
 
-- **[libavif (AOMedia)](https://github.com/AOMediaCodec/libavif)** [![GitHub stars](https://img.shields.io/github/stars/AOMediaCodec/libavif?style=social&color=white)](https://github.com/AOMediaCodec/libavif/stargazers)  
+- **[libavif (AOMedia)](https://github.com/AOMediaCodec/libavif)** [![GitHub_Stars](https://img.shields.io/github/stars/AOMediaCodec/libavif?style=social&color=white)](https://github.com/AOMediaCodec/libavif/stargazers)  
   Portable, open-source reference C implementation for encoding and decoding AV1 Image File Format (AVIF) images with superior compression over JPEG and WebP.
 
-- **[Flyimg](https://github.com/flyimg/flyimg)** [![GitHub stars](https://img.shields.io/github/stars/flyimg/flyimg?style=social&color=white)](https://github.com/flyimg/flyimg/stargazers)  
+- **[Flyimg](https://github.com/flyimg/flyimg)** [![GitHub_Stars](https://img.shields.io/github/stars/flyimg/flyimg?style=social&color=white)](https://github.com/flyimg/flyimg/stargazers)  
   Dockerized open-source image resizing, cropping, and compression microservice powered by `libvips` and `MozJPEG` with Redis caching and S3 integration.
 
 ---
